@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/bootstrap.js">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#"><span class="text-warning"> Auto</span>Belle</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="new.html">New Cars</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="used.html">Used Cars</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="sale.html">Sell Yours</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              For Girls Only
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="girlcar.html">Girls Car</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="drive.html">Drive Teaching</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="She.html">She Bus</a></li>
+            </ul>
+          </li>
+          <!-- <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              For Rent
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">1 day</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">for a week</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">for a month</a></li>
+            </ul>
+          </li> -->
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+        </ul>
+        <div class="login-btn">
+          <button class="btn" style="background-color: hsl(45, 100%, 51%); height: 37px; width: 100px; font-size: 20px; padding-top: 2px;"><a href="login.html" style="text-decoration: none; color: white;">Login </a> <i class="far fa-user"></i></button>
+         
+        </div>
+      </div>
+    </div>
+  </nav>
+      <br><br><br><br>
+    <!-- form -->
+    <div class="container">
+      <div class="row">
+         <div class="col-8">
+            <form style="width: 40rem;">
+                <!-- Name input -->
+                <div data-mdb-input-init class="form-outline mb-4">
+                  <input type="text" id="form4Example1" class="form-control" placeholder="Enter Your Name" Required />
+                </div>
+              
+                <!-- Email input -->
+                <div data-mdb-input-init class="form-outline mb-4">
+                  <input type="email" id="form4Example2" class="form-control" placeholder="Email" Required/>
+                </div>
+                <!-- Phone input -->
+                <div data-mdb-input-init class="form-outline mb-4">
+                    <input type="number" id="form4Example1" class="form-control" placeholder="Phone Number" Required/>
+                  </div>
+              
+                <!-- Message input -->
+                <div data-mdb-input-init class="form-outline mb-4">
+                  <textarea class="form-control" id="form4Example3" rows="1" placeholder="CNIC Number" Required></textarea>
+                </div>
+                <!-- address -->
+                <div data-mdb-input-init class="form-outline mb-4">
+                  <textarea class="form-control" id="form4Example3" rows="3" placeholder="Enter Your Address" Required></textarea>
+                </div>
+              
+                <!-- Checkbox -->
+                <div class="form-check d-flex justify-content-center mb-4">
+                  <input
+                    class="form-check-input me-2"
+                    type="checkbox"
+                    value=""
+                    id="form4Example4"
+                  />
+                  <label class="form-check-label" for="form4Example4" >
+                    Send me a copy of this message
+                  </label>
+                </div>
+                <!-- Submit button -->
+                <button data-mdb-ripple-init type="submit" class="btn btn-primary btn-block mb-4" style="background-color: #2e363f; color: white;">Send</button>
+              </form>
+         </div>
+         <div class="col-4">
+            <div class="card mb-3" style="max-width: 18rem; background-color: #f8f8f8;">
+                <div class="card-header"><img src="pictures/scan.jpg" class="rounded mx auto d block" width="250px" alt=""></div>
+                <div class="card-header"><img src="pictures/buscard.webp" class="rounded mx auto d block" width="250px" alt=""></div>
+                
+              </div>
+         </div>
+      </div>
+  </div>  
+</body>
+</html>

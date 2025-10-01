@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/bootstrap.js">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#"><span class="text-warning"> Auto</span>Belle</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="new.html">New Cars</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="used.html">Used Cars</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="sale.html">Sell Yours</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              For Girls Only
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="girlcar.html">Girls Car</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="drive.html">Drive Teaching</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="She.html">She Bus</a></li>
+            </ul>
+          </li>
+          <!-- <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              For Rent
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">1 day</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">for a week</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">for a month</a></li>
+            </ul>
+          </li> -->
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+        </ul>
+        <div class="login-btn">
+          <button class="btn" style="background-color: hsl(45, 100%, 51%); height: 37px; width: 100px; font-size: 20px; padding-top: 2px;"><a href="login.html" style="text-decoration: none; color: white;">Login </a> <i class="far fa-user"></i></button>
+         
+        </div>
+      </div>
+    </div>
+  </nav>
+      <br><br><br><br>
+      <h1 style="text-align: center;">Enter Your Vehicle Details</h1>
+      <div class="d-grid gap- col-10 mx-auto">
+        <button class="btn" type="button" style="background-color: #41464b; font-weight: 400;color: white;border-left: 1px solid black;"> "Place your Ad just in a few Easy steps. Add Listing Detail, Photos & Features and Publish It.</button>
+      </div>
+      <!-- form -->
+      <div class="container">
+        <div class="row g-3" >
+        <div class="col-md-6 col-lg-4">
+          <div class="form-floating" >
+            <br><br><br><br>
+            Enter your expected Price*         
+            <input type="number" class="form-control" id="floatingInputGrid1" >
+            <label for="floatingInputGrid1"></label><P >Price example: 650 000 0r 1 500 000</P>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="form-floating" >
+            Select Manufacture Year*    
+            <select class="form-select" id="floatingSelectGrid2" aria-label="Floating label select example"placeholder="name@example.com" value="mdo@example.com" >           
+              <option selected>select</option>
+              <option value="1">2023</option>
+              <option value="2">2022</option>
+              <option value="3">2021</option>
+              <option value="3">2020</option>
+              <option value="3">2019</option>
+              <option value="3">2018</option>
+              <option value="3">2017</option>
+              <option value="3">2016</option>
+              <option value="3">2015</option>
+              <option value="3">2014</option>
+            </select>
+            <label for="floatingSelectGrid2"></label>
+          </div>
+        </div>
+
+        <!--  -->
+      </div>
+      <div class="row g-3">
+      <div class="col-md-6 col-lg-4">
+        <div class="form-floating">
+          Brands*
+          
+          <select class="form-select" id="floatingSelectGrid" aria-label="Floating label select example" >
+            <option selected;>select Brands</option>
+            <option value="1">Audi</option>
+            <option value="2">Mbw</option>
+            <option value="3">Honda</option>
+            <option value="3">Toyota</option>
+            <option value="3">Ferrari</option>
+            <option value="3">Suzuki</option>
+            <option value="3">Nissan</option>
+            <option value="3">Proton</option>
+            <option value="3">Hyundai</option>
+            <option value="3">she Bus</option>
+          </select>
+          <label for="floatingSelectGrid"></label>
+        </div>
+      </div>
+    
+
+    <div class="col-md-6 col-lg-4">
+      <div class="form-floating" >
+        Select Exterior Color (optional)
+        <select class="form-select" id="floatingSelectGrid" aria-label="Floating label select example" >
+          <option selected;>select </option>
+          <option value="1">Yellow</option>
+          <option value="2">White</option>
+          <option value="3">Silver</option>
+          <option value="3">Purple</option>
+          <option value="3">Orange</option>
+          <option value="3">Grey</option>
+          <option value="3">Red</option>
+          <option value="3">Brown</option>
+          <option value="3">Gold</option>
+          <option value="3">Bronze</option>
+        </select>
+        <label for="floatingSelectGrid"></label>
+      </div>
+    </div>
+      </div>
+      <div class="row g-3">
+        <div class="col-md-6 col-lg-4">
+          <div class="form-floating" >
+            HoursePower (optional)
+            <select class="form-select" id="floatingSelectGrid" aria-label="Floating label select example" >
+              <option selected;>select Hoursepower</option>
+              <option value="1">40</option>
+              <option value="2">60</option>
+              <option value="3">80</option>
+              <option value="3">100</option>
+              <option value="3">120</option>
+              <option value="3">160</option>
+              <option value="3">180</option>
+              <option value="3">200</option>
+              <option value="3">220</option>
+              <option value="3">240</option>
+              <option value="3">260</option>
+              <option value="3">280</option>
+              <option value="3">300</option>
+              <option value="3">320</option>
+              <option value="3">340</option>
+            </select>
+            <label for="floatingSelectGrid"></label>
+          </div>
+        </div>
+      
+  
+      <div class="col-md-6 col-lg-4">
+        <div class="form-floating" >
+          Gear (optional)
+          <select class="form-select" id="floatingSelectGrid" aria-label="Floating label select example" >
+            <option selected;>select </option>
+            <option value="1">Manual</option>
+            <option value="2">Automatic</option>
+           
+          </select>
+          <label for="floatingSelectGrid"></label>
+        </div>
+      </div>
+        </div>
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-4">
+            <div class="form-floating" >
+              Wheels (optional)
+              <select class="form-select" id="floatingSelectGrid" aria-label="Floating label select example" >
+                <option selected;>select Wheels</option>
+                <option value="1">Rear wheel</option>
+                <option value="2">Two-wheel drive</option>
+                <option value="3">Four-Wheel drive</option>
+              
+                
+              </select>
+              <label for="floatingSelectGrid"></label>
+            </div>
+          </div>
+        
+    
+        <div class="ccol-md-6 col-lg-4">
+          <div class="form-floating" >
+            Select Condition
+            <select class="form-select" id="floatingSelectGrid" aria-label="Floating label select example" >
+              <option selected;>select </option>
+              <option value="1">Old</option>
+              <option value="2">New</option>
+            </select>
+            <label for="floatingSelectGrid"></label>
+          </div>
+        </div>
+          </div>
+          <div class="row g-3">
+            <div class="col-md-6 col-lg-4">
+              <div class="form-floating" >
+                Enter Vehicle Registration Number (optional)
+                <input type="email" class="form-control" id="floatingInputGrid" >
+                <label for="floatingInputGrid"></label><P style="color:grey;"></P>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="form-floating" >
+                Price Status (optional)
+                <select class="form-select" id="floatingSelectGrid" aria-label="Floating label select example" >
+                  <option selected>select price status </option>
+                  <option value="fixed">Fixed</option>
+                  <option value="negitiable">Negotiable</option>
+                </select>
+                <label for="floatingSelectGrid"></label>
+                 </div>
+               </div>
+              </div>
+          </div>
+           
+            <!-- form end -->
+             <!-- card -->
+           
+    
+    <br><br>
+      <footer class="text-white text-center text-lg-start" style="color: black; background-color: #41464b;">
+        <!-- Grid container -->
+        <div class="container p-4">
+          <!--Grid row-->
+          <div class="row mt-4">
+            <!--Grid column-->
+            <div class="col-lg-4 col-md-12 mb-4 mb-md-0">
+              <h5 class="text-uppercase mb-4">About company</h5>
+      
+              <p>
+                AutoBelle is the No. 1 most recognized automotive marketplace visited by more than 25 million in-market consumers each month. Launched in 1998 and headquartered in pakistan.
+      
+              <p>
+                Autobelle is most famous for She Bus which was lanuch in 2000 Now the She bus is most famous girls love to travel in She Bus.
+              </p>
+      
+              <div class="mt-4">
+                <!-- Facebook -->
+                <a type="button" class="btn btn-floating  btn-lg" style="color: aliceblue;"><i class="fab fa-facebook-f"></i></a>
+                <!-- Dribbble -->
+                <a type="button" class="btn btn-floating  btn-lg"><i class="fab fa-dribbble" style="color: aliceblue;"></i></a>
+                <!-- Twitter -->
+                <a type="button" class="btn btn-floating  btn-lg"><i class="fab fa-twitter" style="color: aliceblue;"></i></a>
+                <!-- Google + -->
+                <a type="button" class="btn btn-floating  btn-lg"><i class="fab fa-google-plus-g" style="color: aliceblue;"></i></a>
+                <!-- Linkedin -->
+              </div>
+            </div>
+            <!--Grid column-->
+      
+            <!--Grid column-->
+            <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+              <h5 class="text-uppercase mb-4 pb-1">Search something</h5>
+      
+              <div class="form-outline form-white mb-4">
+                <input type="text" id="formControlLg" class="form-control form-control-lg" />
+                <label class="form-label" for="formControlLg">Search</label>
+              </div>
+      
+              <ul class="fa-ul" style="margin-left: 1.65em;">
+                <li class="mb-3">
+                  <span class="fa-li"><i class="fas fa-home"></i></span><span class="ms-2">Pakistan,Sindh</span>
+                </li>
+                <li class="mb-3">
+                  <span class="fa-li"><i class="fas fa-envelope"></i></span><span class="ms-2">@autobelle.com</span>
+                </li>
+                <li class="mb-3">
+                  <span class="fa-li"><i class="fas fa-phone"></i></span><span class="ms-2">+991 2246 79</span>
+                </li>
+                <li class="mb-3">
+                  <span class="fa-li"><i class="fas fa-print"></i></span><span class="ms-2">+ 01 234 567 89</span>
+                </li>
+              </ul>
+            </div>
+            <!--Grid column-->
+      
+            <!--Grid column-->
+            <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+              <h5 class="text-uppercase mb-4">Opening hours</h5>
+      
+              <table class="table text-center text-white">
+                <tbody class="font-weight-normal">
+                  <tr>
+                    <td>Mon - Thu:</td>
+                    <td>8am - 9pm</td>
+                  </tr>
+                  <tr>
+                    <td>Fri - Sat:</td>
+                    <td>8am - 1am</td>
+                  </tr>
+                  <tr>
+                    <td>Sunday:</td>
+                    <td>9am - 10pm</td>
+                  </tr>
+                </tbody>
+              </table>
+              <br>
+              <hr>
+              <h8>Location: Bloom Residency Civil Line Cant Station Near Bank alhabib</h8>
+              <hr>
+            </div>
+            <!--Grid column-->
+
+          </div>
+          <!--Grid row-->
+        </div>
+        <!-- Grid container -->
+      
+        <!-- Copyright -->
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+          © 2021 Copyright:
+          <a class="text-white" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+        </div>
+        <!-- Copyright -->
+      </footer>
+     
+</body>
+</html>
